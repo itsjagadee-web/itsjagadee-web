@@ -1,0 +1,17 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="secGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C6A15B"/>
+      <stop offset="100%" stop-color="#E7CB8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="24" fill="#14131A"/>
+  <rect width="200" height="200" rx="24" fill="none" stroke="#C6A15B" stroke-width="2" opacity="0.4"/>
+  <!-- Android robot simplified -->
+  <circle cx="100" cy="60" r="26" fill="#C6A15B"/>
+  <rect x="74" y="86" width="52" height="46" rx="8" fill="#C6A15B"/>
+  <rect x="74" y="132" width="16" height="34" rx="4" fill="#C6A15B"/>
+  <rect x="110" y="132" width="16" height="34" rx="4" fill="#C6A15B"/>
+  <rect x="78" y="166" width="20" height="12" rx="2" fill="#A9A293"/>
+  <rect x="102" y="166" width="20" height="12" rx="2" fill="#A9A293"/>
+</svg>

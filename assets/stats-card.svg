@@ -1,36 +1,47 @@
-<svg width="1200" height="220" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg">
+<svg width="2000" height="320" viewBox="0 0 2000 320" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="statsGlow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C6A15B" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#C6A15B" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#C6A15B" stop-opacity="0"/>
+    <linearGradient id="statsGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C6A15B"/>
+      <stop offset="50%" stop-color="#E7CB8A"/>
+      <stop offset="100%" stop-color="#C6A15B"/>
+    </linearGradient>
+    <linearGradient id="statsText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8E3D8"/>
+      <stop offset="100%" stop-color="#C6A15B"/>
     </linearGradient>
   </defs>
+  <rect width="2000" height="320" fill="#0B0B0F"/>
+  <rect x="0" y="0" width="2000" height="2" fill="#14131A"/>
+  <rect x="0" y="318" width="2000" height="2" fill="#14131A"/>
 
-  <!-- Background -->
-  <rect width="1200" height="220" fill="#0B0B0F"/>
+  <!-- Divider lines -->
+  <rect x="400" y="32" width="1" height="256" fill="#C6A15B" opacity="0.15"/>
+  <rect x="800" y="32" width="1" height="256" fill="#C6A15B" opacity="0.15"/>
+  <rect x="1200" y="32" width="1" height="256" fill="#C6A15B" opacity="0.15"/>
+  <rect x="1600" y="32" width="1" height="256" fill="#C6A15B" opacity="0.15"/>
 
-  <!-- Divider lines between stat panels -->
-  <rect x="300" y="28" width="1" height="164" fill="#C6A15B" opacity="0.15"/>
-  <rect x="600" y="28" width="1" height="164" fill="#C6A15B" opacity="0.15"/>
-  <rect x="900" y="28" width="1" height="164" fill="#C6A15B" opacity="0.15"/>
+  <!-- Panel 1: Public Repositories -->
+  <text x="40" y="96" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A9A293" letter-spacing="0.8">Public Repositories</text>
+  <text x="40" y="172" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" fill="#E8E3D8">1</text>
+  <text x="40" y="220" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#7546A8">AETHRAVYA &#8226; AudioFM</text>
 
-  <!-- Panel 1: Member Since -->
-  <text x="40" y="62" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A9A293" letter-spacing="0.5">Member Since</text>
-  <text x="40" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#E8E3D8" letter-spacing="1">Oct 2026</text>
+  <!-- Panel 2: Followers -->
+  <text x="440" y="96" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A9A293" letter-spacing="0.8">Followers</text>
+  <text x="440" y="172" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" fill="#E8E3D8">0</text>
 
-  <!-- Panel 2: Public Repositories -->
-  <text x="340" y="62" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A9A293" letter-spacing="0.5">Public Repositories</text>
-  <text x="340" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#E8E3D8" letter-spacing="1">1</text>
+  <!-- Panel 3: Following -->
+  <text x="840" y="96" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A9A293" letter-spacing="0.8">Following</text>
+  <text x="840" y="172" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" fill="#E8E3D8">0</text>
 
-  <!-- Panel 3: Followers -->
-  <text x="640" y="62" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A9A293" letter-spacing="0.5">Followers</text>
-  <text x="640" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#E8E3D8" letter-spacing="1">0</text>
+  <!-- Panel 4: Member Since -->
+  <text x="1240" y="96" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A9A293" letter-spacing="0.8">Member Since</text>
+  <text x="1240" y="172" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" fill="#E8E3D8">Oct 2026</text>
 
-  <!-- Panel 4: Following -->
-  <text x="940" y="62" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A9A293" letter-spacing="0.5">Following</text>
-  <text x="940" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#E8E3D8" letter-spacing="1">0</text>
+  <!-- Panel 5: Contributions -->
+  <text x="1640" y="96" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A9A293" letter-spacing="0.8">Total Contributions</text>
+  <text x="1640" y="172" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" fill="#E8E3D8">6</text>
+  <text x="1640" y="220" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#7546A8">Oct 6 &#8211; Present</text>
 
-  <!-- Bottom accent glow -->
-  <rect x="40" y="180" width="1120" height="2" fill="url(#statsGlow)"/>
+  <!-- Bottom glow -->
+  <rect x="40" y="260" width="1920" height="2" fill="url(#statsGold)"/>
 </svg>

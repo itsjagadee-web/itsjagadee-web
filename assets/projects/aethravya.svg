@@ -1,0 +1,17 @@
+<svg width="240" height="160" viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="aethGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C6A15B"/>
+      <stop offset="100%" stop-color="#E7CB8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="160" rx="16" fill="#14131A"/>
+  <rect width="240" height="160" rx="16" fill="none" stroke="#C6A15B" stroke-width="2" opacity="0.4"/>
+  <!-- Abstract audio waveform / celestial motif -->
+  <path d="M 40 120 Q 60 80 80 120 T 120 120 T 160 120 T 200 120" fill="none" stroke="#C6A15B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 50 100 Q 70 60 90 100 T 130 100 T 170 100 T 210 100" fill="none" stroke="#7546A8" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="60" cy="40" r="6" fill="#E7CB8A"/>
+  <circle cx="120" cy="40" r="6" fill="#E7CB8A"/>
+  <circle cx="180" cy="40" r="6" fill="#E7CB8A"/>
+  <rect x="100" y="130" width="40" height="6" rx="3" fill="#C6A15B"/>
+</svg>
