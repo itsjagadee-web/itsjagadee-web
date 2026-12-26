@@ -1,0 +1,5 @@
+<svg width="130" height="30" viewBox="0 0 130 30" xmlns="http://www.w3.org/2000/svg">
+  <rect width="130" height="30" rx="15" fill="#16161C"/>
+  <rect x="8" y="8" width="4" height="14" rx="2" fill="#C6A15B"/>
+  <text x="20" y="21" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#E8E3D8">Firebase</text>
+</svg>

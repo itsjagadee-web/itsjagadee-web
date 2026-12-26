@@ -1,0 +1,25 @@
+<svg width="1600" height="400" viewBox="0 0 1600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C6A15B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C6A15B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C6A15B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="400" fill="#0B0B0F"/>
+
+  <!-- Subtle corner accent (top-right) -->
+  <path d="M 1300 40 L 1560 40 L 1560 300" fill="none" stroke="#C6A15B" stroke-width="2" stroke-opacity="0.25"/>
+
+  <!-- Main gold divider -->
+  <rect x="620" y="250" width="4" height="16" fill="#C6A15B"/>
+  <rect x="624" y="256" width="930" height="3" fill="url(#goldGlow)"/>
+
+  <!-- Developer name -->
+  <text x="624" y="185" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#E8E3D8" letter-spacing="2">itsjagadee-web</text>
+
+  <!-- Role / tagline -->
+  <text x="624" y="222" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#A9A293" letter-spacing="1.2">Android Developer  •  Kotlin  •  Jetpack Compose  •  Python</text>
+</svg>

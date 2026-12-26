@@ -1,0 +1,15 @@
+<svg width="1600" height="80" viewBox="0 0 1600 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C6A15B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C6A15B" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#C6A15B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="80" fill="#0B0B0F"/>
+
+  <!-- Matching gold divider -->
+  <rect x="620" y="38" width="4" height="12" fill="#C6A15B"/>
+  <rect x="624" y="42" width="930" height="2" fill="url(#footerGlow)"/>
+</svg>
