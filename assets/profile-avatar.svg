@@ -1,0 +1,35 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="avatarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14131A"/>
+      <stop offset="60%" stop-color="#0B0B0F"/>
+      <stop offset="100%" stop-color="#0B0B0F"/>
+    </radialGradient>
+    <linearGradient id="avatarGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C6A15B"/>
+      <stop offset="50%" stop-color="#E7CB8A"/>
+      <stop offset="100%" stop-color="#C6A15B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="#0B0B0F"/>
+
+  <!-- Outer decorative ring -->
+  <circle cx="512" cy="512" r="460" fill="none" stroke="#C6A15B" stroke-width="12" opacity="0.3"/>
+  <circle cx="512" cy="512" r="440" fill="none" stroke="#7546A8" stroke-width="4" opacity="0.3"/>
+
+  <!-- Central circular field -->
+  <circle cx="512" cy="512" r="300" fill="none" stroke="#C6A15B" stroke-width="2" opacity="0.25"/>
+
+  <!-- Stylized J monogram -->
+  <path d="M 380 820 Q 380 240 560 240 L 620 240 Q 680 240 680 320 Q 680 440 580 520 Q 500 600 400 600 L 280 600 Q 180 600 180 520 Q 180 440 220 360 Q 280 280 360 280" fill="none" stroke="url(#avatarGold)" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Geometric accent dots -->
+  <circle cx="200" cy="840" r="18" fill="#E7CB8A"/>
+  <circle cx="824" cy="840" r="18" fill="#7546A8"/>
+
+  <!-- Subtle corner accents -->
+  <path d="M 920 100 L 980 100 L 980 320" fill="none" stroke="#C6A15B" stroke-width="3" opacity="0.2"/>
+  <path d="M 100 920 L 100 980 L 320 980" fill="none" stroke="#C6A15B" stroke-width="3" opacity="0.2"/>
+</svg>

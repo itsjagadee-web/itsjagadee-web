@@ -1,32 +1,47 @@
 <svg width="2000" height="520" viewBox="0 0 2000 520" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bannerGlow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C6A15B" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#C6A15B" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#C6A15B" stop-opacity="0"/>
+    <linearGradient id="bannerGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C6A15B"/>
+      <stop offset="50%" stop-color="#E7CB8A"/>
+      <stop offset="100%" stop-color="#C6A15B"/>
     </linearGradient>
-    <linearGradient id="brandGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+    <linearGradient id="bannerTextGradient" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#E8E3D8"/>
       <stop offset="100%" stop-color="#C6A15B"/>
     </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
   </defs>
 
   <!-- Background -->
   <rect width="2000" height="520" fill="#0B0B0F"/>
 
-  <!-- Top-right elegant corner accent -->
-  <path d="M 1700 60 L 1940 60 L 1940 340" fill="none" stroke="#C6A15B" stroke-width="2" stroke-opacity="0.18"/>
+  <!-- Subtle secondary background band -->
+  <rect x="0" y="420" width="2000" height="100" fill="#14131A"/>
 
-  <!-- Subtle horizontal divider line -->
-  <rect x="740" y="258" width="4" height="14" fill="#C6A15B"/>
-  <rect x="744" y="265" width="1120" height="2" fill="url(#bannerGlow)"/>
+  <!-- Top-right elegant corner ornament -->
+  <path d="M 1720 60 L 1940 60 L 1940 340 M 1860 60 Q 1940 60 1940 140" fill="none" stroke="#C6A15B" stroke-width="2" opacity="0.18"/>
+  <path d="M 1800 200 Q 1860 200 1860 260" fill="none" stroke="#7546A8" stroke-width="2" opacity="0.25"/>
+
+  <!-- Bottom-left corner ornament -->
+  <path d="M 60 420 L 60 480 L 280 480" fill="none" stroke="#C6A15B" stroke-width="2" opacity="0.18"/>
+  <path d="M 120 420 Q 120 480 180 480" fill="none" stroke="#7546A8" stroke-width="2" opacity="0.25"/>
+
+  <!-- Central decorative divider -->
+  <rect x="896" y="220" width="4" height="80" fill="#C6A15B"/>
+  <rect x="900" y="258" width="200" height="2" fill="url(#bannerGold)"/>
+
+  <!-- Subtle glow behind brand -->
+  <circle cx="1100" cy="260" r="200" fill="#C6A15B" opacity="0.06" filter="url(#softGlow)"/>
 
   <!-- Primary brand name -->
-  <text x="744" y="202" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="url(#brandGradient)" letter-spacing="4">JAGADEE</text>
+  <text x="420" y="205" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="900" fill="url(#bannerTextGradient)" letter-spacing="6">JAGADEE</text>
 
-  <!-- Handle / username -->
-  <text x="744" y="250" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#A9A293" letter-spacing="1">itsjagadee-web</text>
+  <!-- Handle -->
+  <text x="420" y="258" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#A9A293" letter-spacing="2">itsjagadee-web</text>
 
-  <!-- Role / specialty line -->
-  <text x="744" y="296" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#E8E3D8" letter-spacing="0.8">Android Developer  ·  Kotlin  ·  Jetpack Compose  ·  Python</text>
+  <!-- Role -->
+  <text x="420" y="312" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#E8E3D8" letter-spacing="1">Android Developer  &#8226;  App Builder</text>
 </svg>

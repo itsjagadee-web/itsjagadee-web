@@ -1,15 +1,27 @@
-<svg width="2000" height="90" viewBox="0 0 2000 90" xmlns="http://www.w3.org/2000/svg">
+<svg width="2000" height="100" viewBox="0 0 2000 100" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="footerGlow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C6A15B" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#C6A15B" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#C6A15B" stop-opacity="0"/>
+    <linearGradient id="footerGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C6A15B"/>
+      <stop offset="50%" stop-color="#E7CB8A"/>
+      <stop offset="100%" stop-color="#C6A15B"/>
     </linearGradient>
   </defs>
 
-  <rect width="2000" height="90" fill="#0B0B0F"/>
+  <!-- Background -->
+  <rect width="2000" height="100" fill="#0B0B0F"/>
 
-  <!-- Matching gold divider -->
-  <rect x="740" y="46" width="4" height="14" fill="#C6A15B"/>
-  <rect x="744" y="52" width="1120" height="2" fill="url(#footerGlow)"/>
+  <!-- Top border line -->
+  <rect x="0" y="0" width="2000" height="1" fill="#14131A"/>
+
+  <!-- Central decorative divider -->
+  <rect x="896" y="30" width="4" height="40" fill="#C6A15B"/>
+  <rect x="900" y="50" width="200" height="2" fill="url(#footerGold)"/>
+
+  <!-- Bottom-left corner ornament -->
+  <path d="M 60 60 L 60 90 L 180 90" fill="none" stroke="#C6A15B" stroke-width="2" opacity="0.18"/>
+  <path d="M 120 60 Q 120 90 160 90" fill="none" stroke="#7546A8" stroke-width="2" opacity="0.25"/>
+
+  <!-- Top-right corner ornament -->
+  <path d="M 1820 60 L 1820 90 L 1940 90" fill="none" stroke="#C6A15B" stroke-width="2" opacity="0.18"/>
+  <path d="M 1880 60 Q 1820 60 1820 100" fill="none" stroke="#7546A8" stroke-width="2" opacity="0.25"/>
 </svg>

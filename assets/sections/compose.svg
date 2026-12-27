@@ -1,0 +1,18 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="compGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C6A15B"/>
+      <stop offset="100%" stop-color="#E7CB8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="24" fill="#14131A"/>
+  <rect width="200" height="200" rx="24" fill="none" stroke="#C6A15B" stroke-width="2" opacity="0.4"/>
+  <!-- Compose-style canvas with UI elements -->
+  <rect x="40" y="60" width="120" height="80" rx="8" fill="#0B0B0F" stroke="#C6A15B" stroke-width="1"/>
+  <rect x="52" y="72" width="40" height="6" rx="3" fill="#C6A15B"/>
+  <rect x="52" y="84" width="60" height="6" rx="3" fill="#A9A293"/>
+  <rect x="52" y="96" width="40" height="6" rx="3" fill="#A9A293"/>
+  <rect x="128" y="72" width="32" height="30" rx="6" fill="#C6A15B" opacity="0.3"/>
+  <circle cx="100" cy="150" r="14" fill="#7546A8"/>
+  <path d="M 94 144 L 100 156 L 106 144" fill="none" stroke="#E8E3D8" stroke-width="2" stroke-linecap="round"/>
+</svg>
