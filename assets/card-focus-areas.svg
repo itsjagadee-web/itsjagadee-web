@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering Focus Areas Card</title>
+  <desc>Visual card summarizing Jagadee's primary software and AI engineering domains.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070F"/>
+      <stop offset="100%" stop-color="#110E27"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="558" height="218" rx="14" fill="url(#bg)" stroke="#1E2A4A" stroke-width="1.5"/>
+  <rect x="1" y="1" width="558" height="4" rx="2" fill="url(#acc)"/>
+
+  <rect x="24" y="24" width="136" height="24" rx="12" fill="#0E152B" stroke="#8B5CF6" stroke-opacity="0.5"/>
+  <text x="92" y="40" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#A855F7">FOCUS • ACTIVE</text>
+
+  <text x="24" y="84" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F1F5F9">Systems &amp; Applied AI</text>
+  <g transform="translate(24, 108)" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">
+    <circle cx="6" cy="5" r="3.5" fill="#38BDF8"/>
+    <text x="20" y="9">Offline-first neural TTS &amp; Telugu speech tooling</text>
+    <circle cx="6" cy="33" r="3.5" fill="#8B5CF6"/>
+    <text x="20" y="37">Desktop apps, Python SDKs, REST APIs &amp; MCP servers</text>
+    <circle cx="6" cy="61" r="3.5" fill="#2563EB"/>
+    <text x="20" y="65">Automated testing, packaging &amp; release engineering</text>
+  </g>
+</svg>

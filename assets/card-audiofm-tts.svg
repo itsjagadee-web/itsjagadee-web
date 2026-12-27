@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-labelledby="title desc">
+  <title id="title">AudioFM TTS Studio Card</title>
+  <desc>Visual project card for AudioFM TTS Studio, an offline-first Telugu Neural TTS and Audiobook Studio.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070F"/>
+      <stop offset="100%" stop-color="#0D1229"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="558" height="218" rx="14" fill="url(#bg)" stroke="#1E2A4A" stroke-width="1.5"/>
+  <rect x="1" y="1" width="558" height="4" rx="2" fill="url(#acc)"/>
+
+  <!-- Badge -->
+  <rect x="24" y="24" width="122" height="24" rx="12" fill="#0E152B" stroke="#38BDF8" stroke-opacity="0.45"/>
+  <text x="85" y="40" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#38BDF8">PUBLIC • v1.1.0</text>
+
+  <!-- Title -->
+  <text x="24" y="84" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#F1F5F9">AudioFM TTS</text>
+  <text x="24" y="110" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Offline-first Telugu Neural TTS &amp; Audiobook Studio</text>
+  <text x="24" y="130" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748B">5 neural models • 29 voices • CLI, SDK, REST API &amp; MCP</text>
+
+  <!-- Equalizer bars -->
+  <g transform="translate(420, 44)">
+    <rect x="0" y="34" width="8" height="32" rx="4" fill="url(#wave)"><animate attributeName="height" values="28;58;28" dur="1.7s" repeatCount="indefinite"/><animate attributeName="y" values="36;21;36" dur="1.7s" repeatCount="indefinite"/></rect>
+    <rect x="16" y="18" width="8" height="64" rx="4" fill="url(#acc)"><animate attributeName="height" values="64;30;64" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="18;35;18" dur="1.4s" repeatCount="indefinite"/></rect>
+    <rect x="32" y="26" width="8" height="48" rx="4" fill="#8B5CF6"><animate attributeName="height" values="48;72;48" dur="1.9s" repeatCount="indefinite"/><animate attributeName="y" values="26;14;26" dur="1.9s" repeatCount="indefinite"/></rect>
+    <rect x="48" y="10" width="8" height="80" rx="4" fill="url(#wave)"><animate attributeName="height" values="76;36;76" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="12;32;12" dur="1.5s" repeatCount="indefinite"/></rect>
+    <rect x="64" y="28" width="8" height="44" rx="4" fill="#A855F7"><animate attributeName="height" values="44;66;44" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="28;17;28" dur="1.8s" repeatCount="indefinite"/></rect>
+    <rect x="80" y="38" width="8" height="24" rx="4" fill="url(#wave)"><animate attributeName="height" values="24;48;24" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="38;26;38" dur="1.6s" repeatCount="indefinite"/></rect>
+    <rect x="96" y="32" width="8" height="36" rx="4" fill="#8B5CF6"><animate attributeName="height" values="36;18;36" dur="2.0s" repeatCount="indefinite"/><animate attributeName="y" values="32;41;32" dur="2.0s" repeatCount="indefinite"/></rect>
+  </g>
+
+  <!-- Tech pills -->
+  <g transform="translate(24, 166)" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11" fill="#CBD5E1">
+    <rect width="68" height="26" rx="6" fill="#0E152B" stroke="#1E2A4A"/><text x="34" y="17" text-anchor="middle">Python</text>
+    <rect x="76" width="56" height="26" rx="6" fill="#0E152B" stroke="#1E2A4A"/><text x="104" y="17" text-anchor="middle">Rust</text>
+    <rect x="140" width="76" height="26" rx="6" fill="#0E152B" stroke="#1E2A4A"/><text x="178" y="17" text-anchor="middle">Tauri 2</text>
+    <rect x="224" width="60" height="26" rx="6" fill="#0E152B" stroke="#1E2A4A"/><text x="254" y="17" text-anchor="middle">ONNX</text>
+    <rect x="292" width="54" height="26" rx="6" fill="#0E152B" stroke="#1E2A4A"/><text x="319" y="17" text-anchor="middle">MIT</text>
+  </g>
+</svg>

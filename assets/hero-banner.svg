@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title desc">
+  <title id="title">Jagadee — AI and Software Developer</title>
+  <desc>Animated midnight black hero banner featuring electric blue and purple neural geometry for Jagadee's GitHub profile.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070F"/>
+      <stop offset="55%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#0C0A1E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#1E2A4A" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="18%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#05070F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="84%" cy="68%" r="46%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#05070F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#1E2A4A" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="cardClip"><rect x="1" y="1" width="1198" height="358" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <rect width="1200" height="360" fill="url(#glowLeft)"/>
+    <rect width="1200" height="360" fill="url(#glowRight)"/>
+
+    <!-- Top sweeping beam -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent)"/>
+    <rect x="-260" y="0" width="260" height="3" fill="#E0F2FE" opacity="0.85">
+      <animate attributeName="x" from="-260" to="1200" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Right-side neural constellation -->
+    <g opacity="0.9">
+      <line x1="870" y1="90" x2="965" y2="145" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+      <line x1="965" y1="145" x2="1080" y2="95" stroke="#8B5CF6" stroke-opacity="0.38" stroke-width="1.2"/>
+      <line x1="965" y1="145" x2="1015" y2="235" stroke="#2563EB" stroke-opacity="0.45" stroke-width="1.2"/>
+      <line x1="1080" y1="95" x2="1125" y2="205" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1.2"/>
+      <line x1="1015" y1="235" x2="1125" y2="205" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1.2"/>
+      <line x1="870" y1="90" x2="835" y2="215" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="835" y1="215" x2="1015" y2="235" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+      <line x1="965" y1="145" x2="835" y2="215" stroke="#8B5CF6" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="1015" y1="235" x2="915" y2="295" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1"/>
+      <line x1="1125" y1="205" x2="1075" y2="295" stroke="#A855F7" stroke-opacity="0.25" stroke-width="1"/>
+      <line x1="915" y1="295" x2="1075" y2="295" stroke="#8B5CF6" stroke-opacity="0.2" stroke-width="1"/>
+
+      <!-- Outer pulse ring -->
+      <circle cx="965" cy="145" r="32" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1">
+        <animate attributeName="r" values="28;52;28" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.35;0.04;0.35" dur="4.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1015" cy="235" r="26" fill="none" stroke="#A855F7" stroke-opacity="0.22" stroke-width="1">
+        <animate attributeName="r" values="22;44;22" dur="5.6s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.3;0.04;0.3" dur="5.6s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Nodes -->
+      <circle cx="870" cy="90" r="4.5" fill="#38BDF8" filter="url(#softGlow)"/>
+      <circle cx="965" cy="145" r="6.5" fill="#38BDF8" filter="url(#softGlow)">
+        <animate attributeName="r" values="6;7.5;6" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1080" cy="95" r="5" fill="#A855F7" filter="url(#softGlow)"/>
+      <circle cx="1015" cy="235" r="6" fill="#8B5CF6" filter="url(#softGlow)">
+        <animate attributeName="r" values="5.5;7;5.5" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1125" cy="205" r="4.5" fill="#38BDF8" filter="url(#softGlow)"/>
+      <circle cx="835" cy="215" r="3.8" fill="#2563EB"/>
+      <circle cx="915" cy="295" r="3.5" fill="#38BDF8"/>
+      <circle cx="1075" cy="295" r="3.8" fill="#A855F7"/>
+    </g>
+
+    <!-- Eyebrow tag -->
+    <g transform="translate(68, 72)">
+      <rect width="238" height="30" rx="15" fill="#0E152B" stroke="url(#accent)" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4" fill="#38BDF8">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="19.5" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#38BDF8" letter-spacing="1.4">ITSJAGADEE-WEB</text>
+    </g>
+
+    <!-- Main heading -->
+    <text x="68" y="168" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#F1F5F9" letter-spacing="-1.5">Jagadee</text>
+    <rect x="70" y="186" width="120" height="4" rx="2" fill="url(#accent)"/>
+
+    <!-- Role subtitle -->
+    <text x="68" y="226" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="600" fill="url(#accent)" letter-spacing="0.3">AI &amp; Software Developer</text>
+
+    <!-- Value proposition -->
+    <text x="68" y="264" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#94A3B8">Building offline-first neural speech systems, desktop applications, and reliable software architectures.</text>
+
+    <!-- Subtle metadata row -->
+    <g transform="translate(68, 294)" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="12" fill="#64748B">
+      <rect width="124" height="28" rx="7" fill="#0E152B" stroke="#1E2A4A"/>
+      <text x="62" y="18" text-anchor="middle" fill="#CBD5E1">Neural Speech</text>
+      <g transform="translate(136, 0)">
+        <rect width="142" height="28" rx="7" fill="#0E152B" stroke="#1E2A4A"/>
+        <text x="71" y="18" text-anchor="middle" fill="#CBD5E1">Systems &amp; CLI</text>
+      </g>
+      <g transform="translate(290, 0)">
+        <rect width="144" height="28" rx="7" fill="#0E152B" stroke="#1E2A4A"/>
+        <text x="72" y="18" text-anchor="middle" fill="#CBD5E1">Python &amp; Rust</text>
+      </g>
+      <g transform="translate(446, 0)">
+        <rect width="132" height="28" rx="7" fill="#0E152B" stroke="#1E2A4A"/>
+        <text x="66" y="18" text-anchor="middle" fill="#CBD5E1">Open Source</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="358" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
