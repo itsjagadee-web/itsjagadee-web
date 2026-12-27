@@ -5,7 +5,8 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/itsjagadee-web/AudioFM-TTS"><b>Featured Project: AudioFM TTS</b></a> &nbsp;&bull;&nbsp;
+  <a href="https://itsjagadee-web.github.io/"><b>Portfolio Website</b></a> &nbsp;&bull;&nbsp;
+  <a href="https://github.com/itsjagadee-web/AudioFM-TTS"><b>AudioFM TTS</b></a> &nbsp;&bull;&nbsp;
   <a href="https://github.com/itsjagadee-web/AudioFM-TTS/releases/tag/v1.1.0"><b>Latest Release (v1.1.0)</b></a> &nbsp;&bull;&nbsp;
   <a href="https://github.com/itsjagadee-web?tab=repositories"><b>Repositories</b></a> &nbsp;&bull;&nbsp;
   <a href="https://github.com/itsjagadee-web/itsjagadee-web/issues"><b>Contact via Issues</b></a>
@@ -15,15 +16,15 @@
 
 ## About Me
 
-I'm **Jagadee**, an AI and software developer focused on building **offline-first neural speech systems**, **local-first desktop tools**, and **reliable full-stack software**. I care deeply about practical engineering — software that runs predictably without fragile cloud dependencies, ships with automated quality gates, and respects user privacy.
+I'm **Jagadee**, an AI and software developer focused on **offline-first neural speech systems**, **local-first desktop tools**, and **reliable software architectures**. I build tools that run predictably without fragile cloud dependencies, ship with automated quality gates, and respect user privacy.
 
-- **Core Focus:** Applied AI, Telugu neural text-to-speech, Python &amp; Rust systems, desktop applications, and automated testing.
+- **Core Focus:** Offline AI, Telugu neural TTS, Python &amp; Rust systems, desktop applications, and automated testing.
 - **Engineering Style:** Clean architecture, reproducible builds, defensive resource management, and transparent documentation.
-- **Open-Source Philosophy:** Build tools that solve real problems, verify every release, and attribute upstream work clearly.
+- **Portfolio:** [itsjagadee-web.github.io](https://itsjagadee-web.github.io/)
 
 <img src="assets/section-divider.svg" alt="" width="100%" />
 
-## Featured Work
+## Featured Public Projects
 
 <table>
   <tr>
@@ -41,12 +42,15 @@ I'm **Jagadee**, an AI and software developer focused on building **offline-firs
       </p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/card-focus-areas.svg" alt="Engineering Focus Areas — Systems and Applied AI" width="100%" />
+      <a href="https://itsjagadee-web.github.io/">
+        <img src="assets/card-focus-areas.svg" alt="Engineering Focus Areas — Systems and Applied AI" width="100%" />
+      </a>
       <p>
-        <b>AI &amp; Systems Engineering</b> &mdash; Designing resilient synthesis pipelines, cross-platform desktop tooling, backend APIs, and automated verification workflows across Python, Rust, TypeScript, and C++.
+        <b>Portfolio &amp; Systems Engineering</b> &mdash; Explore the live developer portfolio covering offline neural TTS pipelines, desktop tooling, backend APIs, and automated verification workflows across Python, Rust, TypeScript, and C++.
       </p>
       <p>
-        <a href="https://github.com/itsjagadee-web?tab=repositories"><b>Browse Public Repositories &rarr;</b></a>
+        <a href="https://itsjagadee-web.github.io/"><b>Visit Portfolio Website &rarr;</b></a> &nbsp;&middot;&nbsp;
+        <a href="https://github.com/itsjagadee-web?tab=repositories">Public Repositories</a>
       </p>
     </td>
   </tr>
@@ -62,17 +66,19 @@ I'm **Jagadee**, an AI and software developer focused on building **offline-firs
 
 <img src="assets/section-divider.svg" alt="" width="100%" />
 
-## Project Highlights
+## Contribution Activity
 
-| Category | Focus | Verified Public Work |
-|---|---|---|
-| **AI &amp; Machine Learning** | Offline neural TTS, ONNX Runtime, DirectML, audio quality validation | [AudioFM-TTS](https://github.com/itsjagadee-web/AudioFM-TTS) (`v1.1.0`, MIT) |
-| **Desktop &amp; Systems** | Rust + Tauri 2 native studio, adaptive RAM/disk guards, Windows installers | [AudioFM-TTS Releases](https://github.com/itsjagadee-web/AudioFM-TTS/releases/tag/v1.1.0) |
-| **Developer Tooling** | `edge-tts`-style CLI, sync/async Python SDK, FastAPI REST API, FastMCP server | [AudioFM-TTS CLI &amp; SDK](https://github.com/itsjagadee-web/AudioFM-TTS#quick-start) |
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsjagadee-web/itsjagadee-web/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsjagadee-web/itsjagadee-web/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated GitHub contribution snake for itsjagadee-web" src="https://raw.githubusercontent.com/itsjagadee-web/itsjagadee-web/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
 
 <img src="assets/section-divider.svg" alt="" width="100%" />
 
-## GitHub Activity &amp; Statistics
+## GitHub Statistics
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=itsjagadee-web&show_icons=true&hide_border=true&bg_color=05070F&title_color=38BDF8&icon_color=8B5CF6&text_color=CBD5E1&ring_color=8B5CF6" alt="GitHub statistics for itsjagadee-web" height="165" />
@@ -88,10 +94,11 @@ I'm **Jagadee**, an AI and software developer focused on building **offline-firs
 
 ## Verified Links
 
+- **Portfolio Website:** [itsjagadee-web.github.io](https://itsjagadee-web.github.io/)
 - **GitHub Profile:** [github.com/itsjagadee-web](https://github.com/itsjagadee-web)
 - **Flagship Repository:** [AudioFM-TTS](https://github.com/itsjagadee-web/AudioFM-TTS)
 - **Latest Release:** [AudioFM TTS Studio v1.1.0](https://github.com/itsjagadee-web/AudioFM-TTS/releases/tag/v1.1.0)
-- **Discussions &amp; Inquiries:** [Open an Issue](https://github.com/itsjagadee-web/itsjagadee-web/issues)
+- **Contact:** [Open an Issue](https://github.com/itsjagadee-web/itsjagadee-web/issues)
 
 <br />
 

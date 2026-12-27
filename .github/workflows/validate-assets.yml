@@ -1,0 +1,41 @@
+name: Validate SVGs and README Links
+
+on:
+  push:
+    branches: ["main"]
+    paths: ["README.md", "assets/**/*.svg", ".github/workflows/validate-assets.yml"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate SVG XML and relative README references
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, sys, xml.etree.ElementTree as ET
+
+          errors = []
+          for svg in sorted(Path("assets").rglob("*.svg")):
+              try:
+                  ET.parse(svg)
+              except Exception as exc:
+                  errors.append(f"Invalid SVG {svg}: {exc}")
+
+          readme = Path("README.md").read_text(encoding="utf-8")
+          for match in re.findall(r'(?:src|href)="(assets/[^"]+)"', readme):
+              if not Path(match).exists():
+                  errors.append(f"Missing referenced asset: {match}")
+
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print("All SVGs and relative README asset references are valid.")
+          PY
