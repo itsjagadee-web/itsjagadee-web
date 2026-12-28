@@ -103,7 +103,7 @@ Public languages (top 5): HTML 49.6%, CSS 44.9%, JavaScript 5.4% · Public repos
 <!-- HEALTH:START -->
 | Repository | License | Latest CI | Last push | Open issues |
 |---|---|---|---|---|
-| [itsjagadee-web](https://github.com/itsjagadee-web/itsjagadee-web) | MIT | queued | 2026-12-28 | 2 |
+| [itsjagadee-web](https://github.com/itsjagadee-web/itsjagadee-web) | MIT | in_progress | 2026-12-28 | 2 |
 | [itsjagadee-web.github.io](https://github.com/itsjagadee-web/itsjagadee-web.github.io) | MIT | success | 2026-12-28 | 4 |
 <!-- HEALTH:END -->
 
