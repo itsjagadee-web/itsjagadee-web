@@ -52,6 +52,8 @@ def main():
     cutoff = datetime.now(timezone.utc) - timedelta(days=7)
     week = Counter()
     for ev in events:
+        if str(ev.get("actor", {}).get("login", "")).endswith("[bot]"):
+            continue  # exclude our own automation pushes so metrics stay stable
         try:
             ts = datetime.fromisoformat(ev["created_at"].replace("Z", "+00:00"))
         except Exception:
