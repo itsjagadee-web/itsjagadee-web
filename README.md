@@ -95,7 +95,7 @@ Public languages (top 5): HTML 49.6%, CSS 44.9%, JavaScript 5.4% · Public repos
 ### Weekly Activity
 
 <!-- ACTIVITY:START -->
-**Week ending 2026-12-28** (public events only): Create: 1, Public: 1, PullRequest: 8, Push: 3, Release: 1
+**Week ending 2026-12-28** (public events only): Create: 1, PullRequest: 6, Push: 2
 <!-- ACTIVITY:END -->
 
 ### Repository Health
@@ -103,8 +103,8 @@ Public languages (top 5): HTML 49.6%, CSS 44.9%, JavaScript 5.4% · Public repos
 <!-- HEALTH:START -->
 | Repository | License | Latest CI | Last push | Open issues |
 |---|---|---|---|---|
-| [itsjagadee-web](https://github.com/itsjagadee-web/itsjagadee-web) | MIT | success | 2026-12-28 | 0 |
-| [itsjagadee-web.github.io](https://github.com/itsjagadee-web/itsjagadee-web.github.io) | MIT | success | 2026-12-28 | 0 |
+| [itsjagadee-web](https://github.com/itsjagadee-web/itsjagadee-web) | MIT | failure | 2026-12-28 | 2 |
+| [itsjagadee-web.github.io](https://github.com/itsjagadee-web/itsjagadee-web.github.io) | MIT | in_progress | 2026-12-28 | 4 |
 <!-- HEALTH:END -->
 
 <div align="center">
