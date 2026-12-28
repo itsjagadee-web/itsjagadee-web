@@ -32,4 +32,4 @@ jobs:
           python -m pytest tests -q
           --cov=.github/scripts
           --cov-report=term-missing
-          --cov-fail-under=35
+          --cov-fail-under=90
