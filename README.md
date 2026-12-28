@@ -81,13 +81,11 @@ I'm **Jagadee**, an AI and software developer focused on **offline-first neural 
 ## GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=itsjagadee-web&show_icons=true&hide_border=true&bg_color=05070F&title_color=38BDF8&icon_color=8B5CF6&text_color=CBD5E1&ring_color=8B5CF6" alt="GitHub statistics for itsjagadee-web" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsjagadee-web&layout=compact&hide_border=true&bg_color=05070F&title_color=38BDF8&text_color=CBD5E1" alt="Top programming languages for itsjagadee-web" height="165" />
 </div>
 
 <div align="center">
   <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=itsjagadee-web&background=05070F&border=1E2A4A&stroke=38BDF8&ring=8B5CF6&fire=38BDF8&currStreakNum=F1F5F9&currStreakLabel=94A3B8&sideNums=F1F5F9&sideLabels=94A3B8&dates=64748B&hide_border=false" alt="GitHub contribution streak for itsjagadee-web" />
+  <img src="https://streak-stats.demolab.com/?user=itsjagadee-web&background=05070F&border=1E2A4A&stroke=38BDF8&ring=8B5CF6&fire=38BDF8&currStreakNum=F1F5F9&currStreakLabel=94A3B8&sideNums=F1F5F9&sideLabels=94A3B8&dates=64748B&hide_border=false" alt="GitHub contribution streak for itsjagadee-web" />
 </div>
 
 <img src="assets/section-divider.svg" alt="" width="100%" />
