@@ -114,6 +114,19 @@ Public languages (top 5): HTML 49.6%, CSS 44.9%, JavaScript 5.4% · Public repos
 
 <img src="assets/section-divider.svg" alt="" width="100%" />
 
+## Documentation &amp; Architecture
+
+<div align="center">
+  <img src="assets/architecture.svg" alt="Architecture of the public profile and portfolio systems" width="100%" />
+</div>
+
+- **Architecture:** [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — how the self-hosted profile automation works
+- **Roadmap:** [docs/ROADMAP.md](docs/ROADMAP.md) · **Changelog:** [CHANGELOG.md](CHANGELOG.md) · **Benchmarks:** [BENCHMARKS.md](BENCHMARKS.md)
+- **AudioFM organization proposal:** [docs/ORGANIZATION_PROPOSAL.md](docs/ORGANIZATION_PROPOSAL.md) (proposal only — no organization created)
+- **Documentation hub:** [itsjagadee-web.github.io/hub.html](https://itsjagadee-web.github.io/hub.html)
+
+<img src="assets/section-divider.svg" alt="" width="100%" />
+
 ## Verified Links
 
 - **Portfolio Website:** [itsjagadee-web.github.io](https://itsjagadee-web.github.io/)

@@ -1,0 +1,33 @@
+name: Benchmarks
+
+on:
+  schedule:
+    - cron: "45 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  benchmarks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Measure repository benchmarks
+        run: python3 .github/scripts/benchmark.py
+      - name: Commit only if benchmark report changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add BENCHMARKS.md
+          if git diff --cached --quiet; then
+            echo "Benchmark report unchanged - skipping commit."
+          else
+            git commit -m "Update measured repository benchmarks"
+            git push
+          fi
