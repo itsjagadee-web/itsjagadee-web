@@ -6,9 +6,9 @@ Re-run: `python3 .github/scripts/benchmark.py` or the monthly Benchmarks workflo
 | Measure | Value |
 |---|---|
 | SVG assets parsed | 30 |
-| Total SVG XML parse time | 2.5 ms |
-| Total SVG payload | 53373 B (52.1 KiB) |
-| Largest SVG | tech-stack.svg (9327 B) |
+| Total SVG XML parse time | 1.7 ms |
+| Total SVG payload | 52713 B (51.5 KiB) |
+| Largest SVG | tech-stack.svg (9297 B) |
 | README size | 7183 chars / 142 lines |
 | Metrics generator | update_metrics.py (5547 B, stdlib only) |
 
