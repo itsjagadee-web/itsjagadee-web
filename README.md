@@ -6,9 +6,8 @@
 
 <p align="center">
   <a href="https://itsjagadee-web.github.io/"><b>Portfolio Website</b></a> &nbsp;&bull;&nbsp;
-  <a href="https://github.com/itsjagadee-web/AudioFM-TTS"><b>AudioFM TTS</b></a> &nbsp;&bull;&nbsp;
-  <a href="https://github.com/itsjagadee-web/AudioFM-TTS/releases/tag/v1.1.0"><b>Latest Release (v1.1.0)</b></a> &nbsp;&bull;&nbsp;
   <a href="https://github.com/itsjagadee-web?tab=repositories"><b>Repositories</b></a> &nbsp;&bull;&nbsp;
+  <a href="https://github.com/itsjagadee-web/itsjagadee-web/discussions"><b>Discussions</b></a> &nbsp;&bull;&nbsp;
   <a href="https://github.com/itsjagadee-web/itsjagadee-web/issues"><b>Contact via Issues</b></a>
 </p>
 
@@ -29,16 +28,9 @@ I'm **Jagadee**, an AI and software developer focused on **offline-first neural 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/itsjagadee-web/AudioFM-TTS">
-        <img src="assets/card-audiofm-tts.svg" alt="AudioFM TTS Studio — Offline-first Telugu Neural TTS and Audiobook Studio" width="100%" />
-      </a>
+      <img src="assets/card-audiofm-tts.svg" alt="AudioFM TTS Studio — Offline-first Telugu Neural TTS and Audiobook Studio (private flagship project)" width="100%" />
       <p>
-        <b><a href="https://github.com/itsjagadee-web/AudioFM-TTS">AudioFM TTS Studio</a></b> &mdash; Offline-first Telugu neural TTS &amp; audiobook production platform with 5 neural models, 29 Telugu voices, built-in offline MP3 encoding, SQLite WAL resume checkpoints, a Rust/Tauri 2 desktop studio, CLI, Python SDK, FastAPI REST API, and FastMCP server.
-      </p>
-      <p>
-        <a href="https://github.com/itsjagadee-web/AudioFM-TTS/releases/tag/v1.1.0"><b>Download v1.1.0 &rarr;</b></a> &nbsp;&middot;&nbsp;
-        <a href="https://github.com/itsjagadee-web/AudioFM-TTS/blob/master/USER_GUIDE_EN.md">English Guide</a> &nbsp;&middot;&nbsp;
-        <a href="https://github.com/itsjagadee-web/AudioFM-TTS/blob/master/USER_GUIDE_TE.md">తెలుగు గైడ్</a>
+        <b>AudioFM TTS Studio</b> <i>(private flagship)</i> &mdash; Offline-first Telugu neural TTS &amp; audiobook production platform with 5 neural models, 29 Telugu voices, built-in offline MP3 encoding, SQLite WAL resume checkpoints, a Rust/Tauri 2 desktop studio, CLI, Python SDK, FastAPI REST API, and FastMCP server. Source is private; release v1.1.0 shipped via signed-checksum installers to beta testers.
       </p>
     </td>
     <td width="50%" valign="top">
@@ -78,10 +70,42 @@ I'm **Jagadee**, an AI and software developer focused on **offline-first neural 
 
 <img src="assets/section-divider.svg" alt="" width="100%" />
 
+## 3D Contribution Graph
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsjagadee-web/itsjagadee-web/output/profile-3d-contrib/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsjagadee-web/itsjagadee-web/output/profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D GitHub contribution graph for itsjagadee-web" src="https://raw.githubusercontent.com/itsjagadee-web/itsjagadee-web/output/profile-3d-contrib/profile-night-view.svg" width="100%" />
+  </picture>
+</div>
+
+<img src="assets/section-divider.svg" alt="" width="100%" />
+
 ## GitHub Statistics
 
 <div align="center">
+  <img src="assets/metrics.svg" alt="Self-hosted developer metrics for itsjagadee-web (public repositories)" width="100%" />
 </div>
+
+<!-- METRICS:START -->
+Public languages (top 5): HTML 49.6%, CSS 44.9%, JavaScript 5.4% · Public repos: 2 · Public PRs: 3
+<!-- METRICS:END -->
+
+### Weekly Activity
+
+<!-- ACTIVITY:START -->
+**Week ending 2026-12-28** (public events only): Create: 1, Public: 1, PullRequest: 8, Push: 3, Release: 1
+<!-- ACTIVITY:END -->
+
+### Repository Health
+
+<!-- HEALTH:START -->
+| Repository | License | Latest CI | Last push | Open issues |
+|---|---|---|---|---|
+| [itsjagadee-web](https://github.com/itsjagadee-web/itsjagadee-web) | MIT | success | 2026-12-28 | 0 |
+| [itsjagadee-web.github.io](https://github.com/itsjagadee-web/itsjagadee-web.github.io) | MIT | success | 2026-12-28 | 0 |
+<!-- HEALTH:END -->
 
 <div align="center">
   <br />
@@ -94,8 +118,8 @@ I'm **Jagadee**, an AI and software developer focused on **offline-first neural 
 
 - **Portfolio Website:** [itsjagadee-web.github.io](https://itsjagadee-web.github.io/)
 - **GitHub Profile:** [github.com/itsjagadee-web](https://github.com/itsjagadee-web)
-- **Flagship Repository:** [AudioFM-TTS](https://github.com/itsjagadee-web/AudioFM-TTS)
-- **Latest Release:** [AudioFM TTS Studio v1.1.0](https://github.com/itsjagadee-web/AudioFM-TTS/releases/tag/v1.1.0)
+- **Flagship Project:** AudioFM TTS Studio (private; shipped as v1.1.0 to beta testers)
+- **Discussions:** [github.com/itsjagadee-web/itsjagadee-web/discussions](https://github.com/itsjagadee-web/itsjagadee-web/discussions)
 - **Contact:** [Open an Issue](https://github.com/itsjagadee-web/itsjagadee-web/issues)
 
 <br />
